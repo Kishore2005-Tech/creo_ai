@@ -41,7 +41,7 @@ Client (React + Vite) → Express Server → Gemini API
 
 - Node.js (v18 or higher)**
 - npm or yarn**
-- A Gemini API key
+- A Gemini API key**
 - A Clerk account and API keys
 
 ### Installation
