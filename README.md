@@ -32,7 +32,7 @@ The application follows a client-server model where the Express backend acts as 
 ```
 Client (React + Vite) → Express Server → Gemini API
                               ↑
-                        Clerk Auth
+                        Clerk Auth**
 ```
 
 ## Getting Started
