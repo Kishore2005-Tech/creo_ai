@@ -30,7 +30,7 @@ Creo.ai Studio is a full-stack AI-powered content creation platform that lets us
 The application follows a client-server model where the Express backend acts as a secure proxy between the frontend and the Gemini API. This ensures the Gemini API key is never bundled into the client build or exposed in network requests from the browser.
 
 ```
-Client (React + Vite) → Express Server** → Gemini API
+Client (React + Vite) → Express Server → Gemini API
                               ↑
                         Clerk Auth
 ```
